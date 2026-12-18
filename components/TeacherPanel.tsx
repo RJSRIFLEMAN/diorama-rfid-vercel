@@ -20,7 +20,7 @@ export function TeacherPanel({ state, isHardwareMode, onClose }: Props) {
   const [tab, setTab] = useState<Tab>("overview");
 
   function handleSend(cmd: CommandName, enabled?: boolean) {
-    sendCommand(cmd, enabled !== undefined ? { enabled } : undefined);
+    sendCommand(cmd, enabled);
   }
 
   return (
