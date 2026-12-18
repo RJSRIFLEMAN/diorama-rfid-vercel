@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "@fontsource-variable/lexend";
+@import "@fontsource-variable/nunito";
+
+:root {
+  --bg-page: #f6f3ec;
+  --bg-card: #fffdf9;
+  --bg-muted: #efeae0;
+  --ink-primary: #1f2933;
+  --ink-secondary: #52606d;
+  --border-soft: #dcd5c7;
+  --accent-ok: #2f6f4e;
+  --bg-ok: #e6f4ec;
+  --accent-warn: #9a5b13;
+  --bg-warn: #fef3e2;
+  --accent-sim: #2b5c8f;
+  --bg-sim: #e8f1fa;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: "Lexend Variable", "Nunito Variable", system-ui, sans-serif;
+}
+
+/* Mode Tenang: menurunkan kontras tajam & animasi */
+[data-calm="true"] *,
+[data-calm="true"] *::before,
+[data-calm="true"] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.05ms !important;
+}
+
+[data-calm="true"] {
+  --bg-page: #f2efe9;
+  --bg-card: #faf8f4;
+  --border-soft: #e3ded4;
+}
+
+/* Mode Fokus: menyembunyikan panel sekunder agar layar utama bersih */
+[data-focus="true"] [data-secondary-panel="true"] {
+  display: none;
+}
